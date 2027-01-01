@@ -1,0 +1,4 @@
+dealer,fertilizer,allocated_kg,lifted_kg,opening_kg,damaged_kg,price_cap_per_kg,dealer_union
+Demo Traders,UREA,5000,3500,200,0,25,Charpara
+Demo Traders,DAP,2000,2000,0,50,30,Charpara
+Sample Enterprise,UREA,3000,3200,0,0,25,Northpara

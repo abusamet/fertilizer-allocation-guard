@@ -1,0 +1,6 @@
+sale_id,date,dealer,fertilizer,farmer,phone,union,land_bigha,kg,price_per_kg,slip_no
+S1,2027-01-01,Demo Traders,UREA,Demo Farmer A,01710000001,Charpara,4,100,25,SL-001
+S2,2027-01-01,Demo Traders,UREA,Demo Farmer B,01710000002,Charpara,2,100,32,SL-002
+S3,2027-01-01,Demo Traders,DAP,Demo Farmer C,01710000003,Otherpara,1,150,30,SL-002
+S4,2027-01-01,Sample Enterprise,UREA,Demo Farmer D,+8801710000004,Northpara,10,200,25,SL-004
+S5,2027-01-01,Demo Traders,UREA,Demo Farmer A,01710000001,Charpara,4,100,25,SL-005
