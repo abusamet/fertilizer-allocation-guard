@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fertilizer-allocation-guard"
+version = "0.1.0"
+description = "Offline audit of fertilizer dealer allocation, stock, sale prices and farmer waitlists in Bangladesh."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+keywords = ["bangladesh", "fertilizer", "allocation", "audit", "agriculture", "small-business"]
+
+[project.scripts]
+fertilizer-allocation-guard = "fertilizer_allocation_guard.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["fertilizer_allocation_guard*"]
