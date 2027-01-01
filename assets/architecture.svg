@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+<rect width="1280" height="420" fill="#0b1f3a"/>
+<text x="50" y="55" font-family="Segoe UI, Arial, sans-serif" font-size="30" font-weight="700" fill="#f5f7fa">How it works</text>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#f5f7fa">
+<rect x="50" y="110" width="250" height="110" rx="14" fill="#123a5f" stroke="#c9a227"/>
+<text x="75" y="155">allocations.csv</text><text x="75" y="185" fill="#b8c7da" font-size="16">allocated / lifted / cap</text>
+<rect x="50" y="250" width="250" height="110" rx="14" fill="#123a5f" stroke="#c9a227"/>
+<text x="75" y="295">sales.csv + waitlist.csv</text><text x="75" y="325" fill="#b8c7da" font-size="16">slips, kg, price, queue</text>
+<rect x="420" y="180" width="300" height="120" rx="14" fill="#14532d" stroke="#2e7d5b"/>
+<text x="450" y="228">audit engine</text><text x="450" y="258" fill="#b8c7da" font-size="16">stock ledger · price cap</text><text x="450" y="282" fill="#b8c7da" font-size="16">duplicate slips · fair FIFO</text>
+<rect x="840" y="110" width="380" height="110" rx="14" fill="#123a5f" stroke="#c9a227"/>
+<text x="870" y="155">flags + overcharge in taka</text><text x="870" y="185" fill="#b8c7da" font-size="16">unlifted · negative stock · held stock</text>
+<rect x="840" y="250" width="380" height="110" rx="14" fill="#123a5f" stroke="#c9a227"/>
+<text x="870" y="295">text / JSON / CSV report</text><text x="870" y="325" fill="#b8c7da" font-size="16">EN/BN · masked phones · strict exit</text>
+</g>
+<g stroke="#c9a227" stroke-width="3" fill="none">
+<path d="M300 165 L420 215"/><path d="M300 305 L420 265"/>
+<path d="M720 215 L840 165"/><path d="M720 265 L840 305"/>
+</g>
+</svg>
